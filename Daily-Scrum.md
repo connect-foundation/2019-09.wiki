@@ -20,3 +20,12 @@
 | 나영균 | 아이디어 기획서 확정 및 마무리 | 기획서 리뷰 및 수정<br>프로젝트 주제 확정<br>개발세팅/Github 사용규칙/팀 그라운드룰 고민 및 합의 | |  |
 | 장기원 | HLS 방식, azar 조사 | webRTC 구조적인 측면 조사 |  | 병원방문예정 |
 | 조정현 | ICE framework, webRTC 조사 | stun, turn 서버 커스터마이즈 할 방법 고안 |  |  |
+
+## 2019-11-07
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | UI 프로토타입 툴 조사, PAT 및 NAT 개념 공부 | WebRTC 아키텍처 공부 |  |  |
+| 나영균 | WebRTC 스터디, 기획서 제작 툴 조사 | WebRTC, 네트워크 공부 |  |  |
+| 장기원 | UI 프로토타입 툴 조사, WebRTC 스터디 | webRTC 예제 스터디, 네트워크 스터디 |  |  |
+| 조정현 | WebRTC 스터디<br>UDP 펀칭 활용 방안 조사 | STUN서버, Signal서버, Turn서버의 역할 공부 |  |  |
+| 공통 | 기획서 리뷰 및 수정<br> 프로젝트 주제 확정<br> 개발세팅/Github 사용규칙/팀 그라운드룰 고민 및 합의 | 화면기획서 제작<br>개발세팅/Github 사용규칙/팀 그라운드룰 확정 |  |  |
