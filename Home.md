@@ -19,8 +19,6 @@
 
 # github/git rule
 
-- rule은 `~다.` 라는 형식을 지킨다.
-
 ## 1. git 협업 workflow
 - gitflow를 사용한다.
 
