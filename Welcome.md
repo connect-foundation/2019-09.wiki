@@ -1,4 +1,4 @@
 # Welcome to TRYCATCH!!!!!
 
 
-#### sidebar를 이용하세요 >>>
+#### Check out our sidebar >>>>>>
