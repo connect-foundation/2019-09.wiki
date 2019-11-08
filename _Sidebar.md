@@ -8,4 +8,4 @@
   - Scrums
     - [Week1](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum)
 - Project
-  - Game Rule
+  - [Game Rule](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
