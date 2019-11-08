@@ -1,0 +1,10 @@
+- [Welcome](https://github.com/connect-foundation/2019-09/wiki/Home)
+- Team
+  - [Ground Rule](https://github.com/connect-foundation/2019-09/wiki/Ground-Rule)
+  - [Development Setting](https://github.com/connect-foundation/2019-09/wiki/Development-Settings)
+  - [Git/Github Rule](https://github.com/connect-foundation/2019-09/wiki/Github-Git-Rule)
+  - [Coding Convention](https://github.com/connect-foundation/2019-09/wiki/Coding-Convention)
+  - [Scrum Rule](https://github.com/connect-foundation/2019-09/wiki/Scrum-Rule)
+  - [Scrums](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum)
+- Project
+  - Game Rule
