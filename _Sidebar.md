@@ -5,6 +5,7 @@
   - [Git/Github Rule](https://github.com/connect-foundation/2019-09/wiki/Github-Git-Rule)
   - [Coding Convention](https://github.com/connect-foundation/2019-09/wiki/Coding-Convention)
   - [Scrum Rule](https://github.com/connect-foundation/2019-09/wiki/Scrum-Rule)
-  - [Scrums](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum)
+  - Scrums
+    - [Week1](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum)
 - Project
   - Game Rule
