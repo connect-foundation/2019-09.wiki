@@ -4,6 +4,7 @@
 - Today : 오늘 구현할 기능은 무엇인가(어제 구현하지 못한 기능까지 포함)
 - Issue : 생겼던 문제점
 - etc : 개발 이외의 특이사항(컨디션, 상황 등)
+- 최신일자가 상단에 위치한다.
 
 ## 2019-11-08
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
