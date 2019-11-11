@@ -5,7 +5,7 @@
   - [Git/Github Rule](https://github.com/connect-foundation/2019-09/wiki/Github-Git-Rule)
   - [Scrum Rule](https://github.com/connect-foundation/2019-09/wiki/Scrum-Rule)
   - Scrums
-    - [Week1](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum)
-    - [Week2](https://github.com/connect-foundation/2019-09/wiki/Week2)
+    - [Week1](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum-week1)
+    - [Week2](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum-week2)
 - Project
   - [Game Rule](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
