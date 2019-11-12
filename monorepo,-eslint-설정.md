@@ -51,11 +51,23 @@ cd server
     - What format do you want your config file to be in? **JSON**
     - Would you like to install them now with npm? **Yes**
 
-## tap 2칸으로 변경하기
-Preference -> Settings
-![](https://i.imgur.com/mCHJqYb.png)
-
-![](https://i.imgur.com/Pm9HgtD.png)
-
-![](https://i.imgur.com/lg6o7Rn.png)
-
+## monorepo + eslint 적용
+각각의 monorepo에 맞는 옵션을 적용한 eslint를 실행하기 위해서는 working directories에 repo를 설정해줘야한다.
+```
+./.vscode
+{
+  "eslint.workingDirectories": ["server", "client"],
+}
+```
+```
+directory
+root
+|-.vscode
+|   |-settings.json
+|
+|-client
+|   |-.eslintrc.json
+|
+|-server
+|   |-.eslintrc.json
+```
