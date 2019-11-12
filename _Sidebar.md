@@ -11,3 +11,5 @@
     - [Week2](https://github.com/connect-foundation/2019-09/wiki/Meeting-week2)
 - Project
   - [Game Rule](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
+- Research
+  - [jeonghyeonjo](https://github.com/connect-foundation/2019-09/wiki/jeonghyeonjo)
