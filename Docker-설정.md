@@ -6,6 +6,6 @@ apt-get install docker.io<br>
 curl -L "https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose<br>
 chmod +x /usr/local/bin/docker-compose
   - Nginx
-    - FROM nginx:latest
+    - FROM nginx:1.16.1
   - Node
     - FROM node:12.13.0
