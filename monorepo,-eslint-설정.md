@@ -4,9 +4,11 @@
 ```npm install yarn```
 ### yarn workspace 설정
 1. root에서 yarn init 실행
+
 ```yarn init```
 
 2. monorepo 디렉토리 생성
+
 ```mkdir server client```
 
 3. monorepo init(server 디렉토리만)
@@ -23,9 +25,9 @@ private: true,
 ```
 
 # eslint(vscode) 설정
-## VS code ESLint
-1. [VS code extension ESLint 설치](https://noooop.tistory.com/entry/VS-Code%EC%97%90%EC%84%9C-ESLint-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-1-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95)
-
+## vscode ESLint
+1. vscode extensions에서 ESLint 설치
+![](https://i.imgur.com/U1uYEZL.png)
 
 2. elint package 설치
 ```
