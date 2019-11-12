@@ -18,10 +18,12 @@ yarn init
 ```
 4. root 디렉토리의 package.js 수정
 ```
-...
-workspaces: [server, client],
-private: true,
-...
+{
+  ...
+  workspaces: [server, client],
+  private: true,
+  ...
+}
 ```
 
 # eslint(vscode) 설정
