@@ -47,7 +47,7 @@ cd server
     - What type of modules does your project use? **CommonJS (require/exports)**
     - Which framework does your project use? **None of these**
     - Does your project use TypeScript? **No**
-    - Where does your code run? **Browser**
+    - Where does your code run? **Node**
     - How would you like to define a style for your project? **Use a popular style guide**
     - Which style guide do you want to follow? **Airbnb (https://github.com/airbnb/javascript)**
     - What format do you want your config file to be in? **JSON**
