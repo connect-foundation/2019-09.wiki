@@ -55,4 +55,7 @@ cd server
 Preference -> Settings
 ![](https://i.imgur.com/mCHJqYb.png)
 
+![](https://i.imgur.com/Pm9HgtD.png)
+
+![](https://i.imgur.com/lg6o7Rn.png)
 
