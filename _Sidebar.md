@@ -12,7 +12,7 @@
 - Project
   - [Game Rule](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
 - Research
-  - [jeonghyeonjo](https://github.com/connect-foundation/2019-09/wiki/jeonghyeonjo)
+  - Jeonghyeonjo
     - [Docker 설정](https://github.com/connect-foundation/2019-09/wiki/Docker-%EC%84%A4%EC%A0%95)
   - OriginJang
     - [monorepo, eslint](https://github.com/connect-foundation/2019-09/wiki/monorepo,-eslint-%EC%84%A4%EC%A0%95)
