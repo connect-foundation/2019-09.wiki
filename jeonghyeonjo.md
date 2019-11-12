@@ -1,6 +1,6 @@
 # 환경 구축
   - Ubuntu 16.04
-  - Docker
+  - Docker, Docker-compose
     - apt-get update
 apt-get remove docker docker-engine docker.io
 apt-get install docker.io
