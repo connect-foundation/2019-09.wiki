@@ -1,7 +1,7 @@
 # monorepo 설정
 
 ## yarn 설치
-```npm install yarn```
+```npm install yarn --global```
 ### yarn workspace 설정
 1. root에서 yarn init 실행
 
