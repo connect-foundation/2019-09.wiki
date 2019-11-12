@@ -1,4 +1,4 @@
-# monoropo 설정
+# monorepo 설정
 
 ## yarn 설치
 ```npm install yarn```
