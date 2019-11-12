@@ -1,4 +1,4 @@
-# monoropo + eslint(vscode) 설정
+# monoropo 설정
 
 ## yarn 설치
 ```npm install yarn```
@@ -21,6 +21,8 @@ workspaces: [server, client],
 private: true,
 ...
 ```
+
+# eslint(vscode) 설정
 ## VS code ESLint
 1. [VS code extension ESLint 설치](https://noooop.tistory.com/entry/VS-Code%EC%97%90%EC%84%9C-ESLint-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-1-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95)
 
