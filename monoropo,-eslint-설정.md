@@ -1,4 +1,4 @@
-# monoropo + eslint
+# monoropo + eslint(vscode) 설정
 
 ## yarn 설치
 ```npm install yarn```
