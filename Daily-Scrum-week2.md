@@ -1,3 +1,12 @@
+## 2019-11-13
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | 도커로 https서버 구축, eslint설정, socket.io공부 | webRTC 1:1 통신 및 다자간 통신 원리 파악 및 구현 |  |  |
+| 나영균 | docker/nginx/https 설정법 공유 | webRTC 예제 분석 |  |  |
+| 장기원 | 도커로 https 서버 구축,<br>eslint 설정 | WebRTC 다자간 통신 원리 파악 및 구현 |  |  |
+| 조정현 | 도커 https 환경 설정<br>eslint 설정 | WebRTC 예제 코드 분석 | certbot 인증서 자동 갱신 |  |
+| 공통 | 4 Pair Programming으로 프로젝트 초기 기반 셋업 | 4 Pair Programming으로 webRTC 1:1 통신 및 다자간 통신 원리 파악 및 구현, 이력서 완료  | docker-compose up 실행시 env파일을 인식하지 못하는 문제발생 -> 해결 |  |
+
 ## 2019-11-12
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
