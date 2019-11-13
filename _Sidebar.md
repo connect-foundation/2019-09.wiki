@@ -18,3 +18,5 @@
   - OriginJang
     - [monorepo, eslint](https://github.com/connect-foundation/2019-09/wiki/monorepo,-eslint-%EC%84%A4%EC%A0%95)
   - [Mosball](https://github.com/connect-foundation/2019-09/wiki/Mosball)
+  - younguna
+    - [docker container에 수동으로 환경변수 적용 방법](https://github.com/connect-foundation/2019-09/wiki/docker-container-env-workaround(envsubst))
