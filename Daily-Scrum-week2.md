@@ -1,3 +1,12 @@
+## 2019-11-14
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | WebRTC 1:1 영상 채팅 시나리오 분석 | 다자간 통신 코드 분석 및 구현 |  |  |
+| 나영균 | webRTC 예제 분석<br>webRTC 다자간 예제 구현 | webRTC 다자간 예제 분석<br>데모 코드 구현 |  |  |
+| 장기원 | socket.io 공부 | webRTC 관련 용어 정리<br>다자간 통신 예제 분석<br>데모 발표 자료 준비 | 내일 데모 발표 |  |
+| 조정현 | github에 올린 브랜치 실서버 적용 시도(다양한 에러 발생) | 데모 코드 구현<br>webRTC 다자간 예제 분석 |  |  |
+| 공통 | 4 Pair Programming으로 webRTC 1:1 통신 및 다자간 통신 원리 파악 및 구현, 이력서 완료 | 4 Pair Programming으로 webRTC 다자간 통신 예제 분석 |  |  |
+
 ## 2019-11-13
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
