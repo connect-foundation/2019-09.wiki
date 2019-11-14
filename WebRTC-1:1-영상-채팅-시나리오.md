@@ -32,8 +32,8 @@ user1과 user2가 1:1 영상 채팅을 한다고 가정
 
     - ```
       pc.addIceCandidate(new RTCIceCandidate({
-      	sdpMLineIndex: message.label,
-      	candidate: message.candidate
+      	sdpMLineIndex: candidate.label,
+      	candidate: candidate.candidate
       }));
       ```
 
