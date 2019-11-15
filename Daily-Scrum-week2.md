@@ -1,3 +1,12 @@
+## 2019-11-15
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | webRTC 다자간 예제 분석, 다자간 스트리밍 구조 설계 | 다자간 스트리밍 코드 구현, 버그 수정, 배포, 데모 준비 |  |  |
+| 나영균 | webRTC 다자간 예제 분석<br>데모 코드 구현 | 버그 수정, 배포, 데모준비 |  |  |
+| 장기원 | 기술공유 발표 준비<br>다자간 예제 분석 | 데모 준비, 버그 수정, 배포 |  |  |
+| 조정현 | webRTC 다자간 예제 공부<br>vscode remote-ssh 적용 | webRTC 로직 공부 |  |  |
+| 공통 | 4 Pair Programming으로 webRTC 다자간 통신 예제 분석 | 회고 |  |  |
+
 ## 2019-11-14
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
