@@ -45,5 +45,5 @@ user1과 user2가 1:1 영상 채팅을 한다고 가정
 
 #### 참고할만한 정보
 
-- `onaddstream` : setRemoteDescription () 호출 직후에 발생 
-- [`addTrack()`](https://developer.mozilla.org/ko/docs/Web/API/RTCPeerConnection/addTrack) : RTCPeerConnection의 메소드인 addTrack()은 다른 유저에게 전송될 트랙들의 묶음에 신규 미디어 트랙을 추가합니다.
+- `onaddstream` : setRemoteDescription () 호출 직후에 발생. 해당 함수가 deprecated되어 `onTrack`으로 대체해야함
+- [`addTrack()`](https://developer.mozilla.org/ko/docs/Web/API/RTCPeerConnection/addTrack) : RTCPeerConnection의 메소드인 addTrack()은 다른 유저에게 전송될 트랙들의 묶음에 신규 미디어 트랙을 추가 `addStream`를 대체하기 위한 함수
