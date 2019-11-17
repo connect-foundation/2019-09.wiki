@@ -83,9 +83,9 @@ npm run eject
 
 ## 설치
 ```
-yarn global add create-react-app --prefix /usr/local
+sudo yarn global add create-react-app --prefix /usr/local
 or
-npm install create-react-app -g
+sudo npm install create-react-app -g
 ```
 
 ## 실행
