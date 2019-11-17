@@ -98,17 +98,20 @@ yarn install
 ```yarn install``` 이전에 workspaces가 설정되있어야한다.
 
 # eslint
-1. config 파일 생성
-VScode의 팔레트에서 Create eslint config 생성 후 옵션을 입력한다.
-이때, 마지막의 npm 패키지 설치는 하지않는다.(root에서 관리하기 위해)
+**1. config 파일 생성**
 
-2. airbnb config 패키지 설치
+VScode의 팔레트에서 Create eslint config 생성 후 옵션을 입력한다. 이때, 마지막의 npm 패키지 설치는 하지않는다.(root에서 관리하기 위해)
+
+**2. airbnb config 패키지 설치**
+
 airbnb style guide를 사용하기 위해 아래의 패키지를 설치한다. 연관된 패키지도 설치하라고 경고 메시지 나오는데 cra로 이미 설치된 패키지들이다.
+
 ```
 yarn workspace client add eslint-config-airbnb
 ```
 
-3. 기본적인 rule 추가
+**3. 기본적인 rule 추가**
+
 ```js
 // .eslintrc.json
 {
