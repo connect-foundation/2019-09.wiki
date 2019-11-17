@@ -129,3 +129,5 @@ yarn workspace client add eslint-config-airbnb
 
 ```
 
+[airbnb style guide rules](https://github.com/apple77y/javascript/tree/master/react)
+
