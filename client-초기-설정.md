@@ -13,7 +13,7 @@ yarn eject
 or
 npm run eject
 ```
-
+아래는 CRA 프로젝트 생성 시 의존성을 갖는 패키지 목록이다.
 ```js
 //package.js 
 "dependencies": {
@@ -77,9 +77,7 @@ npm run eject
 
 ### 2. 커스텀 가능
 
-만약 커스텀이 필요하다면 eject를 통해 설정을 변경하거나 
-
-[react-app-rewired](https://github.com/timarney/react-app-rewired)를 사용하여 확장할 수 있다.
+만약 커스텀이 필요하다면 eject를 통해 설정을 변경하거나 [react-app-rewired](https://github.com/timarney/react-app-rewired)와 같은 패키지를 사용하여 확장할 수 있다.
 
 ## 설치
 ```
@@ -98,3 +96,33 @@ yarn install
 ```
 우리 프로젝트는 root에서 모듈을 관리하기 때문에 설치된 모듈을 지워준다.
 ```yarn install``` 이전에 workspaces가 설정되있어야한다.
+
+# eslint
+1. config 파일 생성
+VScode의 팔레트에서 Create eslint config 생성 후 옵션을 입력한다.
+이때, 마지막의 npm 패키지 설치는 하지않는다.(root에서 관리하기 위해)
+
+2. airbnb config 패키지 설치
+airbnb style guide를 사용하기 위해 아래의 패키지를 설치한다. 연관된 패키지도 설치하라고 경고 메시지 나오는데 cra로 이미 설치된 패키지들이다.
+```
+yarn workspace client add eslint-config-airbnb
+```
+
+3. 기본적인 rule 추가
+```js
+// .eslintrc.json
+{
+  ...
+  "rules": {
+      "react/jsx-filename-extension": [
+        1,
+        {
+          "extensions": [".js", ".jsx"]
+        }
+      ]
+    }
+  ...
+}
+
+```
+
