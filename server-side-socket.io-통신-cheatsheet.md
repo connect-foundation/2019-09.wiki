@@ -41,7 +41,5 @@ socket.broadcast.to(socketid).emit('message', 'for your eyes only');
 
 #### socketid리스트를 iterate
 ```javascript
-for (var socketid in io.sockets.sockets) {}
-OR
-Object.keys(io.sockets.sockets).forEach((socketid) => {});
+Object.keys(io.sockets.sockets).forEach((socketId) => {});
 ```
