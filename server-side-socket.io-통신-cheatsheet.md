@@ -34,12 +34,12 @@ socket.to('game').emit('message', 'enjoy the game');
 io.of('myNamespace').emit('message', 'gg');
 ```
 
-#### socketid를 가진 client에게 송신
+#### socketId를 가진 client에게 송신
 ```javascript
-socket.broadcast.to(socketid).emit('message', 'for your eyes only');
+socket.broadcast.to(socketId).emit('message', 'for your eyes only');
 ```
 
-#### socketid리스트를 iterate
+#### socketId리스트를 iterate
 ```javascript
 Object.keys(io.sockets.sockets).forEach((socketId) => {});
 ```
