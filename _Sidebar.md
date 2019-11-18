@@ -29,3 +29,4 @@
   - younguna
     - [docker container에 수동으로 환경변수 적용 방법](https://github.com/connect-foundation/2019-09/wiki/docker-container-env-workaround(envsubst))
     - [server-side socket.io cheatsheet](https://github.com/connect-foundation/2019-09/wiki/server-side-socket.io-%ED%86%B5%EC%8B%A0-cheatsheet)
+    - [Ncloud server initial script](https://github.com/connect-foundation/2019-09/wiki/Ncloud-server-initial-script)
