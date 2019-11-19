@@ -8,6 +8,7 @@
   - Scrums
     - [Week1](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum-week1)
     - [Week2](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum-week2)
+    - [week3](https://github.com/connect-foundation/2019-09/wiki/Daily-Scrum-week3)
   - Meetings
     - [Week2](https://github.com/connect-foundation/2019-09/wiki/Meeting-week2)
   - Retrospect
