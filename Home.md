@@ -1,4 +1,4 @@
-# Welcome to TRYCATCH!!!!!
+# Welcome to the wiki of TRY CATCH
 
 ## Team
 - 권기웅 @mosball
