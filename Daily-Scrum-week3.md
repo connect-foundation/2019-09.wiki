@@ -1,3 +1,12 @@
+## 2019-11-21
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | WebRTC를 통한 실시간 스트리밍 구현 | ↓ |  | 금일 4인 페어 |
+| 나영균 | 기존 컴포넌트에 Material ui 적용 / 게임페이지 일부개발 | ↓ |  | 금일 4인 페어 |
+| 장기원 | Material ui 적용하여 리팩토링<br>게임페이지 개발중| ↓ |  | 금일 4인 페어 |
+| 조정현 | 시그널 서버를 통한 sdp교환,<br>ice candidate 교환 및 화면 송출 | ↓ |  | 금일 4인 페어 |
+| 공통 |  | webRTC부분과 react구현 부분을 merge하는 작업 | |  |
+
 ## 2019-11-20
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
