@@ -1,5 +1,5 @@
 - [Welcome](https://github.com/connect-foundation/2019-09/wiki/Home)
-- Team
+- 협업활동
   - [Ground Rule](https://github.com/connect-foundation/2019-09/wiki/Ground-Rule)
   - [Development Setting](https://github.com/connect-foundation/2019-09/wiki/Development-Settings)
   - [Git/Github Rule](https://github.com/connect-foundation/2019-09/wiki/Github-Git-Rule)
@@ -13,11 +13,11 @@
     - [Week2](https://github.com/connect-foundation/2019-09/wiki/Meeting-week2)
   - Retrospect
     - [Week2](https://github.com/connect-foundation/2019-09/wiki/week2-%ED%9A%8C%EA%B3%A0)
-- Project
+- 프로젝트
   - [Game Rule](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
-- Technology Introduction
+- 기술 공유
   - [WebRTC](https://github.com/connect-foundation/2019-09/wiki/WebRTC)
-- Research
+- 기술 조사
   - Jeonghyeonjo
     - [Docker 설정](https://github.com/connect-foundation/2019-09/wiki/Docker-%EC%84%A4%EC%A0%95)
     - [Certbot 설정](https://github.com/connect-foundation/2019-09/wiki/Certbot-%EC%84%A4%EC%A0%95)
