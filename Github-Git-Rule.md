@@ -34,7 +34,7 @@
 - 대분류
     - Feature
     - Fix
-    - Doc
+    - Docs
     - Publishing
     - Setup
     - Refactor
