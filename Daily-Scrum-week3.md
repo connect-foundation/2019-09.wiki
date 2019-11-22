@@ -5,7 +5,7 @@
 | 나영균 | ↓ | ↓ |  |  |
 | 장기원 | ↓ | ↓ |  |  |
 | 조정현 | ↓, webRTC SRTP 기술 조사 | ↓ |  |  |
-| 공통 | webRTC부분과 react구현 부분을 merge하는 작업,<br>데모준비,<br>4인페어 | 코드리뷰 준비/신청, 데모운영신청, 회식 | import 순환 참조 에러 발생 및 해결<br>(import/no-cycle) |  |
+| 공통 | webRTC부분과 react구현 부분을 merge하는 작업,<br>데모준비,<br>4인페어 | 코드리뷰 준비/신청, 데모운영, 회식 | import 순환 참조 에러 발생 및 해결<br>(import/no-cycle) |  |
 
 ## 2019-11-21
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | &nbsp;&nbsp;etc&nbsp;&nbsp; |
