@@ -17,7 +17,7 @@
 - 프로젝트
   - [Game Rule](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
 - 기술 공유
-  - [2주차-WebRTC](https://github.com/connect-foundation/2019-09/wiki/WebRTC)
+  - [2주차-WebRTC](https://github.com/connect-foundation/2019-09/wiki/2%EC%A3%BC%EC%B0%A8-WebRTC)
   - [3주차-WebRTC로직](https://github.com/connect-foundation/2019-09/wiki/3%EC%A3%BC%EC%B0%A8-WebRTC%EB%A1%9C%EC%A7%81)
 - 기술 조사
   - Jeonghyeonjo
