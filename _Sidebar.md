@@ -17,6 +17,7 @@
   - [Game Rule](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
 - 기술 공유
   - [2주차-WebRTC](https://github.com/connect-foundation/2019-09/wiki/WebRTC)
+  - [3주차-WebRTC로직](https://github.com/connect-foundation/2019-09/wiki/3%EC%A3%BC%EC%B0%A8-WebRTC%EB%A1%9C%EC%A7%81)
 - 기술 조사
   - Jeonghyeonjo
     - [Docker 설정](https://github.com/connect-foundation/2019-09/wiki/Docker-%EC%84%A4%EC%A0%95)
