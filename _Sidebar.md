@@ -13,6 +13,7 @@
     - [Week2](https://github.com/connect-foundation/2019-09/wiki/Meeting-week2)
   - Retrospect
     - [Week2](https://github.com/connect-foundation/2019-09/wiki/week2-%ED%9A%8C%EA%B3%A0)
+    - [Week3](https://github.com/connect-foundation/2019-09/wiki/Week3-%ED%9A%8C%EA%B3%A0)
 - 프로젝트
   - [Game Rule](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
 - 기술 공유
