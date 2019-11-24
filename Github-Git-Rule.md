@@ -18,7 +18,7 @@
 #### Feature branch
 - Feature branch는 Develop branch에서만 파생된다.
 - 각기능들이 따로따로 가지게 되는 브랜치다.
-- 실제 브랜치명은 'feature-기능명'으로 한다.
+- 실제 브랜치명은 '{pair시 pair-}구현하는 주제명{refactor시 -refactor}'으로 한다.
 - 브랜치의 커밋들이 많아지지 않도록 feature를 잘게 나누는 것을 기본으로 한다.
     - 커밋이 많이 들어가게되는 feature는 주기적으로 Develop브랜치로 Pull Request(and merge)한뒤 다시 브랜치로 나온다.
 
