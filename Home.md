@@ -7,6 +7,12 @@
 - 조정현 @JeongHyeonJo
 
 ## Table of Contents
+
+### 기획
+- [아이디어기획](https://docs.google.com/document/d/1mIQvQ23GBnNCPnn7sqIn94sEgTJtJ9iOkebCcxdPMng/edit?usp=sharing)
+- [화면기획](https://docs.google.com/presentation/d/12TgjF2qpg-KTm_8YYPE7FZN1k9fs7XMy-VH-C3281QU/edit#slide=id.g740182c995_1_5)
+- [게임규칙](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
+
 ### 규칙
 
   - [그라운드 룰](https://github.com/connect-foundation/2019-09/wiki/Ground-Rule)
