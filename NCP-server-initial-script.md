@@ -6,7 +6,7 @@
 
 #### Script
 ```sh
-# root user의 경우 (ncloud는 root user로 시작)
+# root user의 경우 (NCP server는 root user로 시작)
 
 ## apt-get 업데이트
 apt-get update
