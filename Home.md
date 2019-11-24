@@ -1,10 +1,10 @@
 # Welcome to the wiki of TRY CATCH
 
 ## Team
-- 권기웅 @mosball
-- 나영균 @younguna
-- 장기원 @OriginJang
-- 조정현 @JeongHyeonJo
+- 권기웅 [@mosball](https://github.com/mosball)
+- 나영균 [@younguna](https://github.com/younguna)
+- 장기원 [@OriginJang](https://github.com/OriginJang)
+- 조정현 [@JeongHyeonJo](https://github.com/JeongHyeonJo)
 
 ## Table of Contents
 
@@ -15,12 +15,11 @@
 
 ### 규칙
 
-  - [그라운드 룰](https://github.com/connect-foundation/2019-09/wiki/Ground-Rule)
-  - [Git/Github 룰](https://github.com/connect-foundation/2019-09/wiki/Github-Git-Rule)
-  - [스크럼 룰](https://github.com/connect-foundation/2019-09/wiki/Scrum-Rule)
-  - [회고 규칙](https://github.com/connect-foundation/2019-09/wiki/Restrospect-Rule)
-  - [게임 규칙](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
-  - [개발환경](https://github.com/connect-foundation/2019-09/wiki/Development-Settings)
+- [그라운드 룰](https://github.com/connect-foundation/2019-09/wiki/Ground-Rule)
+- [Git/Github 룰](https://github.com/connect-foundation/2019-09/wiki/Github-Git-Rule)
+- [스크럼 룰](https://github.com/connect-foundation/2019-09/wiki/Scrum-Rule)
+- [회고 규칙](https://github.com/connect-foundation/2019-09/wiki/Restrospect-Rule)
+- [개발환경](https://github.com/connect-foundation/2019-09/wiki/Development-Settings)
 
 ### 기록
 
@@ -40,8 +39,8 @@
 - [monorepo, eslint](https://github.com/connect-foundation/2019-09/wiki/monorepo,-eslint-%EC%84%A4%EC%A0%95)
 - [CRA 설정](https://github.com/connect-foundation/2019-09/wiki/client-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
 - [WebRTC 공부](https://github.com/connect-foundation/2019-09/wiki/Mosball)
-- [WebRTC 1:1 영상 채팅 시나리오](https://github.com/connect-foundation/2019-09/wiki/WebRTC-1:1-%EC%98%81%EC%83%81-%EC%B1%84%ED%8C%85-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+- [WebRTC 1:1 영상채팅 시나리오](https://github.com/connect-foundation/2019-09/wiki/WebRTC-1:1-%EC%98%81%EC%83%81-%EC%B1%84%ED%8C%85-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 - [docker container에 수동으로 환경변수 적용 방법](https://github.com/connect-foundation/2019-09/wiki/docker-container-env-workaround(envsubst))
 - [server-side socket.io cheatsheet](https://github.com/connect-foundation/2019-09/wiki/server-side-socket.io-%ED%86%B5%EC%8B%A0-cheatsheet)
-- [Ncloud server initial script](https://github.com/connect-foundation/2019-09/wiki/Ncloud-server-initial-script)
+- [NCP server initial script](https://github.com/connect-foundation/2019-09/wiki/NCP-server-initial-script)
 
