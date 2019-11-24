@@ -1,4 +1,4 @@
-# Week2(개발 Week1) 회고
+# Sprint2(개발 Sprint1) 회고
 ## 2019-11-15
 - 권기웅
     - Keep
