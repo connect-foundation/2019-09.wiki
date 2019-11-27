@@ -1,4 +1,4 @@
-## 2019-11-25 화
+## 2019-11-26 화
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
 | 권기웅 | ↓ | ↓ |  |  |
