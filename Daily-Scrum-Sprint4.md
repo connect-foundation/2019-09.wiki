@@ -1,3 +1,12 @@
+## 2019-11-27 수
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | ↓ | state 분리, ChattingManager 구현 |  |  |
+| 나영균 | ↓ | 게임시스템 이벤트순서도를 따라 개발 |  |  |
+| 장기원 | ↓ | state 분리, ChattingManager 구현 |  |  |
+| 조정현 | ↓ | 게임시스템 이벤트순서도를 따라 개발 |   |  |
+| 공통 | 2인 페어 개발<br>(게임, 채팅) | 2인 페어 개발<br>(게임, 채팅/뷰) |  |  |
+
 ## 2019-11-26 화
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
