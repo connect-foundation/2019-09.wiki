@@ -1,3 +1,12 @@
+## 2019-11-29 금
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | PlayerPanel 구현 및 스타일 작업, 어두운 테마 개발 | 어두운 테마 개발 | matarial ui에서 제공하는 input border 스타일 커스터마이징 실패 |  |
+| 나영균 | 채팅룸 이탈과 출입 관련 로직 수정 |  |  |  |
+| 장기원 | PlayerPanel 구현 및 스타일 작업 |  |  |  |
+| 조정현 | 채팅룸 이탈과 출입 관련 로직 수정 | 발표 |  |  |
+| 공통 | 디버깅 | 데모준비, 코드리뷰 제출 |  |  |
+
 ## 2019-11-28 목
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
