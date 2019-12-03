@@ -12,6 +12,9 @@
 - [아이디어기획](https://docs.google.com/document/d/1mIQvQ23GBnNCPnn7sqIn94sEgTJtJ9iOkebCcxdPMng/edit?usp=sharing)
 - [화면기획](https://docs.google.com/presentation/d/12TgjF2qpg-KTm_8YYPE7FZN1k9fs7XMy-VH-C3281QU/edit#slide=id.g740182c995_1_5)
 - [게임규칙](https://github.com/connect-foundation/2019-09/wiki/Game-Rule)
+- [중간데모시나리오](https://github.com/connect-foundation/2019-09/wiki/%EC%A4%91%EA%B0%84%EB%8D%B0%EB%AA%A8%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+- [sprint5데모시나리오](https://github.com/connect-foundation/2019-09/wiki/Sprint5-%EB%8D%B0%EB%AA%A8%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+- [게임 시나리오 이벤트](https://github.com/connect-foundation/2019-09/wiki/%EA%B2%8C%EC%9E%84-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-%EC%9D%B4%EB%B2%A4%ED%8A%B8)
 
 ### 규칙
 
