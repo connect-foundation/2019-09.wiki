@@ -1,3 +1,12 @@
+## 2019-12-05 목
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | game system 중 게임 전 준비 상황 완료 | game system 단어 선택 후 게임 시작 기능 구현 |  |  |
+| 나영균 | Mobile View 완성, Ranking 페이지 디자인요소 제외하고 완성 | 모바일뷰/랭킹뷰 리팩토링, 인게임에서 필요한 컴포넌트 개발 |  |  |
+| 장기원 | game system 중 게임 전 준비 상황 완료 | game system 단어 선택 후 게임 시작 기능 구현 |  |  |
+| 조정현 | Mobile View 완성, Mysql Docker 설정, Sequelize 모델 생성 | Ranking 저장 기능, Ranking 가져오는 기능, quiz 모델 저장 기능, quiz 모델 가져오는 기능 |  |  |
+| 공통 |  |  |  |  |
+
 ## 2019-12-04 수
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
