@@ -1,3 +1,12 @@
+## 2019-12-06 금
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | game system 단어 선택 후 게임 시작 기능 구현 | ↓ |  |  |
+| 나영균 | 모바일뷰/랭킹뷰 리팩토링, 인게임에서 필요한 컴포넌트 개발, 기술공유 자료 준비 | ↓ |  |  |
+| 장기원 | game system 단어 선택 후 게임 시작 기능 구현 | ↓ | |  |
+| 조정현 | 데이터베이스 구현 완료<br>(Ranking, Quiz 모델) | ↓ |  |  |
+| 공통 |  | 버그데이 준비 |  |  |
+
 ## 2019-12-05 목
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
