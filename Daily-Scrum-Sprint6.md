@@ -1,3 +1,12 @@
+## 2019-12-12 목
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | 게임 페이지 UI 개선 | ↓ |  |  |
+| 나영균 | disconnectingHandler fix <br> Round 플레이 진행하도록 fix | ↓ |  |  |
+| 장기원 | 랭킹페이지 무한스크롤, 랭킹 api 구현 | ↓ |  |  |
+| 조정현 | 클라이언트에서 정답을 맞추지 못할 경우 게임 진행<br>중간에 유저가 나갈 경우 에러 처리 | ↓ |  |  |
+| 공통 |  | 버그데이 준비(버그 탐색 -> 수정) |  |  |
+
 ## 2019-12-11 수
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
