@@ -8,6 +8,8 @@
 
 ## Table of Contents
 
+## [Welcome](https://github.com/connect-foundation/2019-09/wiki/Home)
+
 ### 기획
 - [아이디어기획](https://docs.google.com/document/d/1mIQvQ23GBnNCPnn7sqIn94sEgTJtJ9iOkebCcxdPMng/edit?usp=sharing)
 - [화면기획](https://docs.google.com/presentation/d/12TgjF2qpg-KTm_8YYPE7FZN1k9fs7XMy-VH-C3281QU/edit#slide=id.g740182c995_1_5)
@@ -36,6 +38,7 @@
 - [3주차-WebRTC로직](https://github.com/connect-foundation/2019-09/wiki/3%EC%A3%BC%EC%B0%A8-WebRTC%EB%A1%9C%EC%A7%81)
 - [4주차-중간발표](https://github.com/connect-foundation/2019-09/wiki/4%EC%A3%BC%EC%B0%A8-%EC%A4%91%EA%B0%84%EB%B0%9C%ED%91%9C)
 - [5주차-websocket/redis/pm2](https://github.com/connect-foundation/2019-09/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%EC%9E%90%EB%A3%8C-socket.io,-pm2,-redis)
+- [6주차-custom hook](https://github.com/connect-foundation/2019-09/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0%EC%9E%90%EB%A3%8C-Custom-Hook)
 
 ### 기술 조사
 
@@ -48,3 +51,4 @@
 - [docker container에 수동으로 환경변수 적용 방법](https://github.com/connect-foundation/2019-09/wiki/docker-container-env-workaround(envsubst))
 - [server-side socket.io cheatsheet](https://github.com/connect-foundation/2019-09/wiki/server-side-socket.io-%ED%86%B5%EC%8B%A0-cheatsheet)
 - [NCP server initial script](https://github.com/connect-foundation/2019-09/wiki/NCP-server-initial-script)
+
