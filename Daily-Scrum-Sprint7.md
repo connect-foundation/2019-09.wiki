@@ -1,3 +1,12 @@
+## 2019-12-18 수
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | config와 constants통합, 매직 스트링(색상) 상수로 분리 | 핸들러 리팩토링 및 서버 null 체크 |  |  |
+| 나영균 | Game 페이지 컴포넌트 리팩토링 | Game 페이지 컴포넌트 테스트 코드 작성 / 서버 상수 분리작업 |  |  |
+| 장기원 | config와 constants 통합<br>클라이언트 컴포넌트 정리 |  토스트 버그 수정<br>컴포넌트 리팩토링<br>테스트 코드 작성 |  |  |
+| 조정현 | gameController 리팩토링 | 서버사이드 상수 외부화 |  |  |
+| 공통 |  |  |  |  |
+
 ## 2019-12-17 화
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
