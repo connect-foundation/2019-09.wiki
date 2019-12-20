@@ -1,3 +1,12 @@
+## 2019-12-18 금
+| &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
+| :---: | --- | --- | --- | --- |
+| 권기웅 | 서버사이드 핸들러 리팩토링 및 예외처리 | 이벤트 순서도 작성, readme.md 작성 |  |  |
+| 나영균 | hooks top레벨로 이동 <br> alert->toast 변경 <br> | 이벤트 순서도 작성  |  |  |
+| 장기원 | 랭킹페이지 warning 제거<br>hooks 공부 | 이벤트 순서도 작성 |  |  |
+| 조정현 | 테스트 코드 미약한 시작<br>게임 오류 탐색 | 문서 작성(readme.md 부분에서 우리의 고민이 잘 드러나게) |  |  |
+| 공통 |  | 데모준비 |  |  |
+
 ## 2019-12-17 목
 | &nbsp;&nbsp;Name&nbsp;&nbsp; | Yesterday | Today | Issue | etc |
 | :---: | --- | --- | --- | --- |
