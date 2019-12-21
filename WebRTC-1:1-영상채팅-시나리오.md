@@ -9,7 +9,7 @@ user1과 user2가 1:1 영상 채팅을 한다고 가정
 3. [user1/user2] 방에 모든 유저가 입장완료되면, 각 유저는 ```RTCPeerConnection```객체를 생성한 후 아래 3개의 이벤트의 핸들러를 등록한다.
 
    - ```onicecandidate```
-   - ```onaddstream``` or `ontrack`
+   - `ontrack`
    - ```onremovestream```
 
 4. [user1/user2] 위에서 생성한 ```RTCPeerConnection```객체의 ```addStream()```를 통해 ```localStream```을 추가한다.
