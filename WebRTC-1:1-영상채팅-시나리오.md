@@ -18,20 +18,20 @@ user1과 user2가 1:1 영상 채팅을 한다고 가정
 
 6. [user1] `socket.io`를 통해 user2에게 `description`객체를 전달한다.
 
-7. [user2] user2는 user1의 `description`을 `pc.setRemoteDescription(new RTCSessionDescription(description));` 함수를 통해 등록한다.
+7. [user2] user2는 user1의 `description`을 `RTCPeerConnection.setRemoteDescription(new RTCSessionDescription(description));` 함수를 통해 등록한다.
 
-8. [user2] `pc.createAnswer()`를 통해 `sessionDescription`생성 후 `pc.setLocalDescription(sessionDescription)`을 통해 `description`을 등록한다.
+8. [user2] `RTCPeerConnection.createAnswer()`를 통해 `sessionDescription`생성 후 `RTCPeerConnection.setLocalDescription(sessionDescription)`을 통해 `description`을 등록한다.
 
 9. [user2] `socket.io`를 통해 user1에게 `description`객체를 전달한다.
 
-10. [user1] user1은 user2의 `description`을 `pc.setRemoteDescription(new RTCSessionDescription(description));` 함수를 통해 등록한다.
+10. [user1] user1은 user2의 `description`을 `RTCPeerConnection.setRemoteDescription(new RTCSessionDescription(description));` 함수를 통해 등록한다.
 
 11. [user1/user2] `setRemoteDescription`을 등록하고나면, 위의 `onicecandidate`에 등록해두었던 핸들러가 동작한다. `socket.io`를 통해 서로의 `candidate`를 전달한다.
 
 12. [user1/user2] 서로가 전달한 `candidate`를 아래 코드를 통해 추가한다.
 
     - ```
-      pc.addIceCandidate(new RTCIceCandidate({
+      RTCPeerConnection.addIceCandidate(new RTCIceCandidate({
       	sdpMLineIndex: candidate.label,
       	candidate: candidate.candidate
       }));
