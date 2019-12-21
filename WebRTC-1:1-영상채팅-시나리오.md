@@ -14,7 +14,7 @@ user1과 user2가 1:1 영상 채팅을 한다고 가정
 
 4. [user1/user2] 위에서 생성한 ```RTCPeerConnection```객체의 ```addStream()```를 통해 ```localStream```을 추가한다.
 
-5. [user1] 4번 작업이 완전히 끝나면, ```Initiator```인 user1은 ```pc.createOffer()```를 통해 ```sessionDescription```생성 후 `pc.setLocalDescription(sessionDescription)`을 통해 `description`을 등록한다.
+5. [user1] 4번 작업이 완전히 끝나면, ```Initiator```인 user1은 ```RTCPeerConnection.createOffer()```를 통해 ```sessionDescription```생성 후 `RTCPeerConnection.setLocalDescription(sessionDescription)`을 통해 `description`을 등록한다.
 
 6. [user1] `socket.io`를 통해 user2에게 `description`객체를 전달한다.
 
